@@ -71,7 +71,7 @@ jobs:
 
       - name: Publish NuGet
         run: |
-          dotnet nuget push *.nupkg --api-key ${{ secrets.NUGET_TOKEN }} --source https://api.nuget.org/v3/index.json
+          dotnet nuget push *.nupkg --api-key ${{ secrets.NUGET_TOKEN }} --source https://api.nuget.org/v3/index.json --skip-duplicate
 
       - name: Publish Release
         uses: softprops/action-gh-release@v2
