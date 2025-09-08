@@ -70,10 +70,8 @@ jobs:
           name: NuGet
 
       - name: Publish NuGet
-        shell: cmd
         run: |
-          nuget push *.nupkg -ApiKey ${{ secrets.NUGET_TOKEN }} -Source https://api.nuget.org/v3/index.json
-          if %ERRORLEVEL% NEQ 0 exit /B %ERRORLEVEL%
+          dotnet nuget push *.nupkg --api-key ${{ secrets.NUGET_TOKEN }} --source https://api.nuget.org/v3/index.json
 
       - name: Publish Release
         uses: softprops/action-gh-release@v2
