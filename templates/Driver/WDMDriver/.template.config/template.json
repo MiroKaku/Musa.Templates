@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "MeeSong",
+  "classifications": [
+    "Common",
+    "Driver",
+    "WDM"
+  ],
+  "identity": "Musa.Driver.WDMDriver",
+  "name": "Musa WDM Driver",
+  "shortName": "musa.wdm",
+  "tags": {
+    "language": "C++",
+    "type": "project"
+  },
+  "sourceName": "MusaSamplesWDMDriver",
+  "preferNameDirectory": true,
+  "guids": [
+    "03CEA0CB-003C-4FA7-9998-0E4FDB874B96"
+  ]
+}

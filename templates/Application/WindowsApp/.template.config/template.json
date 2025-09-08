@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "MeeSong",
+  "classifications": [
+    "Common",
+    "Win32"
+  ],
+  "identity": "Musa.Templates.Win32App",
+  "name": "Musa Win32 Application",
+  "shortName": "musa.winapp",
+  "tags": {
+    "language": "C++",
+    "type": "project"
+  },
+  "sourceName": "MusaSamplesWinApp",
+  "preferNameDirectory": true,
+  "guids": [
+    "03CEA0CB-003C-4FA7-9998-0E4FDB874B96"
+  ]
+}

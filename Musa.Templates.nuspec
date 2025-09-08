@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata minClientVersion="2.5">
+    <id>Musa.Templates</id>
+    <version>$version$</version>
+    <title>MSVC project templates</title>
+    <authors>MeeSong</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>NuGetIcon.png</icon>
+    <readme>README.md</readme>
+    <description>Project templates based on Mile.Project.Configurations</description>
+    <tags>Mile Musa MeeSong Template MSVC Cpp</tags>
+    <packageTypes>
+      <packageType name="Template" />
+    </packageTypes>
+    <repository type="git" url="https://github.com/MiroKaku/Musa.Templates" branch="main" commit="$commit$" />
+  </metadata>
+  <files>
+    <file src="README.md" target="README.md" />
+    <file src="NuGetIcon.png" target="NuGetIcon.png" />
+    <file src="templates\**" target="content\"/>
+  </files>
+</package>

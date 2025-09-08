@@ -1,0 +1,92 @@
+## 
+## PROJECT:   Musa.Templates
+## FILE:      .editorconfig
+## PURPOSE:   The root .editorconfig file
+## 
+## LICENSE:   The MIT License
+## 
+## MAINTAINER: MeeSong (meesong@outlook.com)
+## 
+
+# top-most EditorConfig file
+root = true
+
+# Baseline
+[*]
+charset = utf-8
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = false
+max_line_length = 150
+cpp_indent_lambda_braces_when_parameter = true
+
+# ReSharper properties
+resharper_cpp_keep_user_linebreaks = true
+resharper_cpp_wrap_lines = true
+resharper_cpp_wrap_before_colon = true
+resharper_cpp_line_break_before_comma_in_member_initializer_lists = true
+
+# Markdown
+[*.md]
+insert_final_newline = true
+
+# MSBuild
+[*.{csproj,proj,projitems,shproj,fsproj,target,props}]
+indent_style = space
+indent_size = 2
+
+# XML config files
+[*.{config,nuspec,resx,natvis,manifest}]
+indent_style = space
+indent_size = 2
+
+# C/C++ files
+[*.{c,c++,cc,cpp,cxx,h,h++,hh,hpp,hxx,ixx,cppm,ipp,odl,idl,inl,ipp,tlh,tli}]
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+vc_generate_documentation_comments = doxygen_slash_star
+
+# C# and VB.NET files
+[*.{cs,csx,vb,vbx,asmx}]
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Assembly files
+[*.{asm,inc,s,nasm}]
+charset = utf-8
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# JSON and XML files
+[*.{js,json,xml,toml,xaml,yaml}]
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Resource files
+[*.rc]
+charset = utf-16le
+
+# INF files
+[*.inf]
+charset = utf-16le
+
+# Batch files
+[*.bat]
+charset = utf-16le
+insert_final_newline = true
+
+# Shell scripts
+[*.sh]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true

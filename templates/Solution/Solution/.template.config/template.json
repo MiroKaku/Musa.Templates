@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "MeeSong",
+  "classifications": [
+    "Solution"
+  ],
+  "identity": "Musa.Templates.Solution",
+  "name": "Musa Solution",
+  "shortName": "musa.sln",
+  "tags": {
+    "type": "solution"
+  },
+  "sourceName": "MusaSamplesSolution",
+  "preferNameDirectory": true,
+  "symbols": {
+    "slnx": {
+      "type": "parameter",
+      "dataType": "bool",
+      "defaultValue": "true"
+    }
+  },
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "condition": "(slnx == true)",
+          "exclude": [
+            "MusaSamplesSolution.sln",
+            "BuildAllTargets.sln.proj"
+          ],
+          "rename": {
+            "BuildAllTargets.slnx.proj": "BuildAllTargets.proj"
+          }
+        },
+        {
+          "condition": "(slnx == false)",
+          "exclude": [
+            "MusaSamplesSolution.slnx",
+            "BuildAllTargets.slnx.proj"
+          ],
+          "rename": {
+            "BuildAllTargets.sln.proj": "BuildAllTargets.proj"
+          }
+        }
+      ]
+    }
+  ]
+}

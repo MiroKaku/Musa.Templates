@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "MeeSong",
+  "classifications": [
+    "Common",
+    "Library"
+  ],
+  "identity": "Musa.Templates.StaticLibrary",
+  "name": "Musa Static Library",
+  "shortName": "musa.lib",
+  "tags": {
+    "language": "C++",
+    "type": "project"
+  },
+  "sourceName": "MusaSamplesStaticLibrary",
+  "preferNameDirectory": true,
+  "guids": [
+    "03CEA0CB-003C-4FA7-9998-0E4FDB874B96"
+  ]
+}
